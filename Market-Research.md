@@ -1,17 +1,17 @@
-## 🔍 Similar products
+## Similar products
 - Groupselect (lms của trường HCMUT): chỉ giúp cho sinh viên tạo và tham gia nhóm đơn giản trong 1 nhóm lớp cụ thể (Lxx).
 - CSE Captone Manager [link-web](https://project.cse.hcmut.edu.vn/): chỉ giúp sinh viên tìm kiếm và tham gia nhóm Đồ án tốt nghiệp của 1 Khoa.
 
 ---
 
-## 🔍 Insights & Market Gaps
+## Insights & Market Gaps
 
 Hiện nay, sinh viên khi cần **tìm nhóm học tập hoặc nhóm làm project cho từng môn học** thường:
 - Đăng bài trong **Facebook group của trường hoặc lớp**
 - Chat trong **Messenger, Zalo, Discord**
 - Hoặc hỏi trực tiếp trong lớp.
 
-➡️ Các cách này **thủ công**, **khó tìm lại thông tin**, và **không có hệ thống quản lý nhóm theo môn học**.  
+==> Các cách này **thủ công**, **khó tìm lại thông tin**, và **không có hệ thống quản lý nhóm theo môn học**.  
 Không có nền tảng nào cho phép:
 - Tra cứu **theo mã hoặc tên môn học**,
 - Xem **các nhóm hiện có của môn đó**,
@@ -19,7 +19,7 @@ Không có nền tảng nào cho phép:
 
 ---
 
-## 💡 Gaps & Opportunities
+## Gaps & Opportunities
 
 | Hiện trạng | Vấn đề tồn tại | Cơ hội cho giải pháp |
 |-------------|----------------|------------------------|
@@ -29,7 +29,7 @@ Không có nền tảng nào cho phép:
 
 ---
 
-## 🚀 Summary of Opportunities
+## Summary of Opportunities
 
 Giải pháp **“Team Up”** mà nhóm đang phát triển:
 - **Lấp khoảng trống** giữa các nền tảng group và hệ thống học tập chính thức (như LMS).
