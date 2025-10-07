@@ -1,4 +1,4 @@
-# 💡 Business Model Canvas – Team Up
+# Business Model Canvas – Team Up
 ![hình Canvas template](https://imagedelivery.net/xbsYPGC2JzolxD8T9X951A/www.iteratorshq.com/2020/06/app_design_template_business_canvas.jpg/w=9999)
 
 | **Phần** | **Mục** | **Nội dung** |
