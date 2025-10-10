@@ -10,7 +10,6 @@
 ## Quick Links
 
 ### Tài liệu dự án
-- [Project Overview](Project-Overview.md) - Tổng quan về dự án TeamUp
 - [MVP Features](MVP-Features.md) - Các tính năng cốt lõi của phiên bản MVP
 - [Business Canvas](Business-Canvas.md) - Mô hình kinh doanh và chiến lược
 - [Market Research](Market-Research.md) - Nghiên cứu thị trường và đối thủ cạnh tranh
